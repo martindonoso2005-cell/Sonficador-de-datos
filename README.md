@@ -6,6 +6,16 @@
 
 ---
 
+## Objetivos
+- Traducir un **conjunto de datos reales** a sonido para que se puedan percibir patrones sin leer una tabla.
+- Definir y justificar un **mapeo** entre variables de los datos y parámetros musicales.
+- Presentar el resultado en una página web con un reproductor simple.
+
+## Público y contexto de uso
+Personas sin formación en sismología (estudiantes, público de un museo o de una exposición de divulgación) que quieren entender cuán frecuentes y cuán fuertes han sido los grandes terremotos. También es útil para personas con baja visión, porque la información se recibe por el oído. Se escucha en el computador o el celular, idealmente con audífonos.
+
+---
+
 ## 1. Descripción del Proyecto y Dataset
 El proyecto consiste en la traducción y representación acústica de datos cuantitativos e históricos sobre los 27 terremotos más destructivos y de mayor magnitud registrados en la historia de la humanidad, permitiendo percibir la periodicidad y severidad sísmica a través del sonido.
 
@@ -38,6 +48,26 @@ La experiencia interactiva está implementada de forma directa en la web:
 
 ---
 
+## Proceso
+1. **Recolección:** se reunieron los 27 terremotos de mayor magnitud registrados, con fecha, lugar, coordenadas y número de muertes.
+2. **Limpieza:** los datos se ordenaron en una tabla con columnas numéricas que TwoTone pudiera leer ([`terremotos_mayor_magnitud_twotone.csv`](terremotos_mayor_magnitud_twotone.csv)).
+3. **Mapeo en TwoTone:** se dejó el año como línea de tiempo y la magnitud como altura y dinámica (sección 2), porque así se escuchan claramente los sismos más fuertes, como Valdivia 1960.
+4. **Exportación y web:** el resultado se exportó como `audio.mp3` y se integró en una página con reproductor y barra de avance.
+
+![Reproductor de la sonificación](docs/interfaz.jpg)
+
+## Tecnologías
+- **[TwoTone](https://twotone.io)** (Google News Initiative) para sonificar el CSV.
+- **HTML, CSS y JavaScript** con el elemento de audio HTML5 para el reproductor.
+- Publicado con **GitHub Pages**.
+
+## Cómo usarlo
+- **En línea:** abre la [página publicada](https://martindonoso2005-cell.github.io/Sonficador-de-datos/) y toca **Reproducir**.
+- **En local:** descarga el repositorio y abre `index.html`.
+- **Rehacer la sonificación:** sube `terremotos_mayor_magnitud_twotone.csv` a [TwoTone](https://app.twotone.io) y aplica el mapeo de la sección 2.
+
+---
+
 ## 4. Estructura del Repositorio
 A diferencia de estructuras anidadas, todos los recursos esenciales del proyecto residen en la raíz del repositorio:
 
@@ -46,3 +76,4 @@ A diferencia de estructuras anidadas, todos los recursos esenciales del proyecto
 ├── audio.mp3                            # Renderizado sonoro exportado desde TwoTone
 ├── terremotos_mayor_magnitud_twotone.csv # Dataset con los 27 terremotos procesados
 └── README.md                            # Documentación técnica del proyecto
+```
