@@ -64,7 +64,7 @@ La experiencia interactiva está implementada de forma directa en la web:
 ## Cómo usarlo
 - **En línea:** abre la [página publicada](https://martindonoso2005-cell.github.io/Sonficador-de-datos/) y toca **Reproducir**.
 - **En local:** descarga el repositorio y abre `index.html`.
-- **Rehacer la sonificación:** sube `terremotos_mayor_magnitud_twotone.csv` a [TwoTone](https://app.twotone.io) y aplica el mapeo de la sección 2.
+- **Rehacer la sonificación:** sube `terremotos_mayor_magnitud_twotone.csv` a [TwoTone](https://twotone.io) y aplica el mapeo de la sección 2.
 
 ---
 
